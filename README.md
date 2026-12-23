@@ -1,9 +1,10 @@
 ## Hi there 👋
 
 **Teresiah Karanja | Python Developer | Automation and AI Tools**
+
 Building practical tools that solve actual problems. Based in Nairobi, Kenya.
 
-**What I build **
+**What I build**
 . Data pipelines and automation scripts in python
 . REST APIs with FastAPI and Flask
 . Machine learning tools for fitness and performance tracking
